@@ -21,11 +21,11 @@ La cartella [esempi](esempi) contiene un export della partitura e quattro render
 
 | File | Contenuto |
 | --- | --- |
-| [partitura con sonogramma.pdf](esempi/partitura%20con%20sonogramma.pdf) | Le sette pagine della partitura di montaggio, esportate dall'applicazione con il sonogramma del render. |
+| [partitura con sonogramma.pdf](esempi/partitura%20con%20sonogramma.pdf) | Le sette pagine della partitura di montaggio, esportate dall'applicazione con il sonogramma del render quadrifonico, una riga per canale. |
 | [statico - onda quadra RC.wav](esempi/statico%20-%20onda%20quadra%20RC.wav) | Rumore statico, modulazione per impulsi con fronti RC. |
 | [statico - modulazione per impulsi algoritmica.wav](esempi/statico%20-%20modulazione%20per%20impulsi%20algoritmica.wav) | Rumore statico, modulazione per impulsi con profilo algoritmico. |
 | [statico - taglio del nastro a 45 gradi.wav](esempi/statico%20-%20taglio%20del%20nastro%20a%2045%20gradi.wav) | Rumore statico, inviluppo da taglio del nastro a 45 gradi. |
-| [modello del rumore - onda quadra RC.wav](esempi/modello%20del%20rumore%20-%20onda%20quadra%20RC.wav) | Modello del rumore, modulazione per impulsi con fronti RC. Il sonogramma del PDF viene da questo render. |
+| [modello del rumore - onda quadra RC.wav](esempi/modello%20del%20rumore%20-%20onda%20quadra%20RC.wav) | Modello del rumore, modulazione per impulsi con fronti RC. Il sonogramma del PDF viene dal render quadrifonico degli stessi materiali. |
 
 I file audio sono render stereofonici della partitura, 81 secondi, 44,1 kHz, 16 bit. Cambiano la sorgente di rumore e l'inviluppo degli impulsi, che si scelgono nella finestra dei generatori.
 
@@ -82,11 +82,11 @@ The folder [esempi](esempi) holds an export of the score and four audio renders 
 
 | File | Content |
 | --- | --- |
-| [partitura con sonogramma.pdf](esempi/partitura%20con%20sonogramma.pdf) | The seven pages of the montage score, exported from the application with the sonogram of the render. |
+| [partitura con sonogramma.pdf](esempi/partitura%20con%20sonogramma.pdf) | The seven pages of the montage score, exported from the application with the sonogram of the quadraphonic render, one row per channel. |
 | [statico - onda quadra RC.wav](esempi/statico%20-%20onda%20quadra%20RC.wav) | Static noise, pulse modulation with RC edges. |
 | [statico - modulazione per impulsi algoritmica.wav](esempi/statico%20-%20modulazione%20per%20impulsi%20algoritmica.wav) | Static noise, pulse modulation with the algorithmic profile. |
 | [statico - taglio del nastro a 45 gradi.wav](esempi/statico%20-%20taglio%20del%20nastro%20a%2045%20gradi.wav) | Static noise, envelope from a tape cut at 45 degrees. |
-| [modello del rumore - onda quadra RC.wav](esempi/modello%20del%20rumore%20-%20onda%20quadra%20RC.wav) | Noise model, pulse modulation with RC edges. The sonogram in the PDF comes from this render. |
+| [modello del rumore - onda quadra RC.wav](esempi/modello%20del%20rumore%20-%20onda%20quadra%20RC.wav) | Noise model, pulse modulation with RC edges. The sonogram in the PDF comes from the quadraphonic render of the same materials. |
 
 The audio files are stereo renders of the score, 81 seconds, 44.1 kHz, 16 bit. They differ in the noise source and in the pulse envelope, both chosen in the generators window.
 
