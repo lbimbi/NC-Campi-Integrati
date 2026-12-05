@@ -53,6 +53,10 @@ L'applicazione è freeware. Si scarica e si usa gratuitamente. © 2025-2026 Luca
 
 I manuali sono distribuiti con licenza [Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it) (CC BY-NC-ND 4.0). © 2026 Luca Bimbi.
 
+I file audio della cartella [esempi](esempi) sono distribuiti con la stessa licenza, CC BY-NC-ND 4.0. © 2026 Luca Bimbi. La licenza riguarda i file prodotti dall'autore. Non si estende ai campioni usati dall'applicazione che sono estratti da altri documenti sonori.
+
+Il PDF della partitura con sonogramma è distribuito con la stessa licenza, CC BY-NC-ND 4.0. © 2026 Luca Bimbi.
+
 Il testo completo è nel file [LICENSE.md](LICENSE.md).
 
 ---
@@ -113,5 +117,9 @@ Unzip the archive into a folder of your choice. The application stays inside tha
 The application is freeware. It may be downloaded and used free of charge. © 2025-2026 Luca Bimbi, all rights reserved. The third-party libraries contained in the application remain under their own licences. The texts are in the folder "licenze di terze parti" of each zip.
 
 The manuals are distributed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) licence (CC BY-NC-ND 4.0). © 2026 Luca Bimbi.
+
+The audio files in the folder [esempi](esempi) are distributed under the same licence, CC BY-NC-ND 4.0. © 2026 Luca Bimbi. The licence covers the files produced by the author. It does not extend to the samples used by the application that are excerpts from other sound documents.
+
+The PDF of the score with sonogram is distributed under the same licence, CC BY-NC-ND 4.0. © 2026 Luca Bimbi.
 
 The full text is in the file [LICENSE.md](LICENSE.md).

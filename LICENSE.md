@@ -17,3 +17,13 @@
 **Italiano.** I manuali in PDF di questo repository, *Campi Integrati - manuale* e *Campi Integrati - manuale tecnico*, sono distribuiti con licenza Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0). Copyright © 2026 Luca Bimbi. Il testo della licenza è alla pagina https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.it
 
 **English.** The PDF manuals in this repository, *Campi Integrati - manuale* and *Campi Integrati - manuale tecnico*, are distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). Copyright © 2026 Luca Bimbi. The licence text is available at https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+## Esempi / Examples
+
+**Italiano.** I file audio in WAV della cartella `esempi` sono distribuiti con licenza Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0). Copyright © 2026 Luca Bimbi. La licenza riguarda i file prodotti dall'autore. Non si estende ai campioni usati dall'applicazione che sono estratti da altri documenti sonori.
+
+Il PDF della partitura con sonogramma, nella stessa cartella, è distribuito con la stessa licenza CC BY-NC-ND 4.0. Copyright © 2026 Luca Bimbi.
+
+**English.** The WAV audio files in the folder `esempi` are distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). Copyright © 2026 Luca Bimbi. The licence covers the files produced by the author. It does not extend to the samples used by the application that are excerpts from other sound documents.
+
+The PDF of the score with sonogram, in the same folder, is distributed under the same CC BY-NC-ND 4.0 licence. Copyright © 2026 Luca Bimbi.
