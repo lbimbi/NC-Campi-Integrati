@@ -24,6 +24,10 @@
 
 Il PDF della partitura con sonogramma, nella stessa cartella, è distribuito con la stessa licenza CC BY-NC-ND 4.0. Copyright © 2026 Luca Bimbi.
 
+I file audio e la partitura sono una realizzazione di *Campi integrati n. 1* (1959) di Franco Evangelisti.
+
 **English.** The WAV audio files in the folder `esempi` are distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). Copyright © 2026 Luca Bimbi. The licence covers the files produced by the author. It does not extend to the samples used by the application that are excerpts from other sound documents.
 
 The PDF of the score with sonogram, in the same folder, is distributed under the same CC BY-NC-ND 4.0 licence. Copyright © 2026 Luca Bimbi.
+
+The audio files and the score are a realisation of *Campi integrati n. 1* (1959) by Franco Evangelisti.

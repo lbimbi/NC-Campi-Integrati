@@ -57,6 +57,8 @@ I file audio della cartella [esempi](esempi) sono distribuiti con la stessa lice
 
 Il PDF della partitura con sonogramma è distribuito con la stessa licenza, CC BY-NC-ND 4.0. © 2026 Luca Bimbi.
 
+I file audio e la partitura sono una realizzazione di *Campi integrati n. 1* (1959) di Franco Evangelisti.
+
 Il testo completo è nel file [LICENSE.md](LICENSE.md).
 
 ---
@@ -121,5 +123,7 @@ The manuals are distributed under the [Creative Commons Attribution-NonCommercia
 The audio files in the folder [esempi](esempi) are distributed under the same licence, CC BY-NC-ND 4.0. © 2026 Luca Bimbi. The licence covers the files produced by the author. It does not extend to the samples used by the application that are excerpts from other sound documents.
 
 The PDF of the score with sonogram is distributed under the same licence, CC BY-NC-ND 4.0. © 2026 Luca Bimbi.
+
+The audio files and the score are a realisation of *Campi integrati n. 1* (1959) by Franco Evangelisti.
 
 The full text is in the file [LICENSE.md](LICENSE.md).
